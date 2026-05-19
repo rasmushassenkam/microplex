@@ -1,0 +1,27 @@
+{
+  "name": "microplex",
+  "version": "0.1.0",
+  "description": "A lightweight, zero-allocation ECS for TypeScript. Inspired by miniplex.",
+  "type": "module",
+  "main": "./src/microplex.ts",
+  "types": "./src/microplex.ts",
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ecs",
+    "entity-component-system",
+    "gamedev",
+    "miniplex",
+    "typescript"
+  ],
+  "author": "Rasmus Hassenkam Pedersen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rasmushassenkam/microplex.git"
+  },
+  "sideEffects": false
+}
