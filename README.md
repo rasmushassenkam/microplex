@@ -12,19 +12,16 @@ API-compatible drop-in inspired by [miniplex](https://github.com/hmans/miniplex)
 
 ## Installation
 
-Not currently published to npm. Use it directly from this repo:
-
 ```bash
-# As a git dependency
-npm install github:<your-username>/microplex
-
-# Or just copy src/microplex.ts into your project — it has no dependencies.
+npm install microplex-ecs
 ```
+
+It has no dependencies, so you can also copy `src/microplex.ts` straight into your project.
 
 ## Quick start
 
 ```typescript
-import { World } from "./microplex";
+import { World } from "microplex-ecs";
 
 // Describe your entities with a TypeScript type.
 type Entity = {
@@ -188,7 +185,7 @@ Returned from `.where(...)`. Read-only snapshot of entities matching a predicate
 Type helper. Given an entity type `E` and a union of keys `K`, returns `E` with those keys guaranteed non-nullable. Used internally by `world.with(...)`; exported for when you need to write functions that take narrowed entities.
 
 ```typescript
-import type { WithRequired } from "./microplex";
+import type { WithRequired } from "microplex-ecs";
 
 type Mover = WithRequired<Entity, "position" | "velocity">;
 

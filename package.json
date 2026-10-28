@@ -1,5 +1,5 @@
 {
-  "name": "microplex",
+  "name": "microplex-ecs",
   "version": "0.1.0",
   "description": "A lightweight, zero-allocation ECS for TypeScript. Inspired by miniplex.",
   "type": "module",
