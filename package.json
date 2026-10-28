@@ -3,13 +3,23 @@
   "version": "0.1.0",
   "description": "A lightweight, zero-allocation ECS for TypeScript. Inspired by miniplex.",
   "type": "module",
-  "main": "./src/microplex.ts",
-  "types": "./src/microplex.ts",
+  "main": "./dist/microplex.js",
+  "types": "./dist/microplex.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/microplex.d.ts",
+      "default": "./dist/microplex.js"
+    }
+  },
   "files": [
-    "src",
+    "dist",
     "LICENSE",
     "README.md"
   ],
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build"
+  },
   "keywords": [
     "ecs",
     "entity-component-system",
@@ -23,5 +33,8 @@
     "type": "git",
     "url": "git+https://github.com/rasmushassenkam/microplex.git"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
